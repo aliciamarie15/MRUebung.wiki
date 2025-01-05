@@ -1,6 +1,10 @@
 This was our first proper time working with Github, thus we had to get to know many of the commands from scratch which was quite challenging at first.
 In case it is needed, following you will find our most used commands to properly maintain this project.
 
+# Gitignore
+
+For the gitignore we used a standardized file for Unity Projects which is commonly used and just needs to be placed at the root of your project: [Git-ignore-File](https://github.com/github/gitignore/blob/main/Unity.gitignore)
+
 
 # Git Branches
 
