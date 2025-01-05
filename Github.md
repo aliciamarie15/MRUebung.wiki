@@ -31,6 +31,31 @@ To switch to a different branch:
 git checkout <branchName>
 ```
 
+## Testing a Branch (in the Cave)
+1. Fetching the branch you want to test:
+   ```bash
+   git fetch
+   ```
+2. Display available branches:
+   ```bash
+   git branch -a
+   ```
+3. Checkout the branch you want to test:
+   ```bash
+   git checkout <testBranch>
+   ```
+You can now test the branch and also start the project in the Cave (if you have connected the Cave Computer with your Github Repo).  
+
+4. Refreshing the test branch locally:
+   ```bash
+   git pull origin <testBranch>
+   ```
+5. Leaving the test branch (no changes you want to save):
+   ```bash
+   git checkout <master/differentBranch>
+   ```
+
+
 ## Merging a Test Branch into Master
 To merge a test branch into the master branch:
 1. Switch to the master branch:
