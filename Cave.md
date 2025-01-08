@@ -1,0 +1,3 @@
+# Background 
+Wir haben das Projekt Cave Tools als Grundlage genommen. Zusätzlich wollten wir allerdings einen Hintergrund einfügen, damit die Anwendung ein bisschen ansprechender optisch aussieht. Bei Unity-Projekten wird häufig eine Skybox verwendet, allerdings wird diese nicht richtig in der Cave angezeigt. Stattdessen sind auf den Cave-Wänden schwarze Dreiecke zu sehen, die den eigentlich gewünschten Hintergrund überdecken. Wir hatten die Idee, stattdessen eine Panorama-Wand zu benutzen, die sich um den Raum herumkrümmt und diese ansprechend mit einem Bild auszukleiden. 
+Dazu haben wir eine [Github-Doku](https://gist.github.com/mattvr/8cdcc922d1a75d0a7a7abf5d46e23ef0) gefunden und diese verwendet und noch ein wenig zugearbeitet.
