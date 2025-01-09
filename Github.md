@@ -5,6 +5,8 @@ In case it is needed, following you will find our most used commands to properly
 
 For the gitignore we used a standardized file for Unity Projects which is commonly used and just needs to be placed at the root of your project: [Git-ignore-File](https://github.com/github/gitignore/blob/main/Unity.gitignore)
 
+# Git commit ... 
+
 
 # Git Branches
 
