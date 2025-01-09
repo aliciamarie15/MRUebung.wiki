@@ -1,0 +1,1 @@
+When the KInect is integrated in the project you can only build it with a Windows computer. 
