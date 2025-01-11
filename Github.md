@@ -1,8 +1,3 @@
-# Using a `.gitignore` File
-For Unity projects, use the standardized `.gitignore` file: [Unity .gitignore](https://github.com/github/gitignore/blob/main/Unity.gitignore).
-Place the file at the root of your project to prevent unwanted files from being tracked.
-
----
 # GitHub Commands Guide
 
 This guide provides an overview of the most commonly used GitHub commands to help you manage and maintain projects effectively.
@@ -175,9 +170,8 @@ When conflicts occur:
    git push origin --delete <branchName>
    ```
 
+---
 
-
-
-
-
-
+# Using a `.gitignore` File
+For Unity projects, use the standardized `.gitignore` file: [Unity .gitignore](https://github.com/github/gitignore/blob/main/Unity.gitignore).
+Place the file at the root of your project to prevent unwanted files from being tracked.
