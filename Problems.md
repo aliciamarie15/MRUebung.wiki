@@ -1,0 +1,1 @@
+At a certain point we had developed our project and wanted and also needed to try it out in the Cave. However, when starting the software the Kinect would not automatically turn on.
