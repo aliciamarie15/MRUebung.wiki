@@ -15,3 +15,7 @@ When working with the Kinect, there are several important considerations to ensu
 
 - [Kinect for Windows SDK Documentation](https://docs.microsoft.com/en-us/previous-versions/windows/kinect/dn758680(v=ieb.10))  
 - [Kinect Developer Forum](https://social.msdn.microsoft.com/Forums/en-US/home?forum=kinectv2)  
+
+# Problems
+
+At a certain point we had developed our project and wanted and also needed to try it out in the Cave. However, when starting the software the Kinect would not automatically turn on.
